@@ -418,3 +418,21 @@ article {
 		background-image: none;
 	}
 }
+
+/* POPUP */
+.bg-popup {
+	background-image: url("../assets/popup/decembre_2026_desktop.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	height: 495px;
+	width: 660px;
+}
+
+@media (width < 48rem) { 
+	.bg-popup {
+		background-image: url("../assets/popup/decembre_2026_mobile.jpg");
+		height: 600px;
+		width: 300px;
+	}	
+}

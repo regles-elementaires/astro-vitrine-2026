@@ -1,0 +1,56 @@
+<!-- Overlay -->
+<div id="overlay"
+     class="fixed inset-0 bg-black/70 flex items-center justify-center z-100">
+
+  <!-- Dialog -->
+  <div id="dialog"
+    class="relative bg-popup rounded-lg focus:outline-none flex flex-col justify-center align-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="dialogTitle">
+
+    <button id="closeBtn"
+        aria-label="Fermer la modale"
+        class="absolute top-0 right-0 inline-flex justify-center rounded-md
+                bg-white px-3 md:px-4 py-1.5 md:py-2 text-remaroon font-bold text-xl md:text-2xl hover:cursor-pointer">
+        X
+    </button>
+       
+    <h3 id="dialogTitle" class="text-white text-center mb-6">
+        Mes règles,<br/>
+        Mes droits.
+    </h3>
+
+    <p class="text-white text-md text-center font-semibold mb-6">
+        Ensemble, faisons avancer<br/>la justice menstruelle
+    </p>
+
+    <div class="text-center mt-2">
+        <a href="https://justicemenstruelle.regleselementaires.com/" target="_blank"
+            class="small-maroon-shadow font-lorimer bg-rebeige-300 text-remaroon p-2">
+            Je fais un don
+        </a>
+    </div>    
+  </div>
+</div>
+
+<script>
+// app.js
+const overlay  = document.getElementById("overlay");
+const closeBtn = document.getElementById("closeBtn");
+
+// close modal (button)
+closeBtn.addEventListener("click", closeModal);
+
+// close modal (Esc key)
+window.addEventListener("keydown", e => {
+  if (e.key === "Escape" && !overlay.classList.contains("hidden")) {
+    closeModal();
+  }
+});
+
+function closeModal() {
+  overlay.classList.add("hidden");
+  openBtn.focus(); // return focus
+}
+</script>

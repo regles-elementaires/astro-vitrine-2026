@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import { SITE_TITLE } from '../consts';
+import Modal from '../components/Modal.astro';
 import FAQ from '../components/FAQ.astro';
 import ExclamationMark from '../assets/home/exclamation-mark.svg';
 import HeroMobile from '../assets/home/hero-mobile.png';
@@ -27,6 +28,7 @@ const mostRecentPost = posts.shift();
 
 <Base title={SITE_TITLE}>
 	<main>
+		<Modal />
 		<div id="hero" class="px-5 md:px-15 flex justify-center bg-rebeige-300">
 			<div class="w-11/12 md:w-10/12 flex flex-col items-end py-10 md:py-20">
 				<div class="w-full flex flex-col md:flex-row justify-between text-rered">
