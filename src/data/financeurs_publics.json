@@ -2,6 +2,14 @@
 "category": "Financeurs publics",
 "partners": [
 	{ 
+	"name": "Agence Nationale du Sport",
+	"image": "/images/partenaires/financeurs-publics/agence-sport.png"
+	},
+	{ 
+	"name": "Ministère des sports",
+	"image": "/images/partenaires/financeurs-publics/ministere-sport.png"
+	},
+	{ 
 	"name": "Cités éducatives",
 	"image": "/images/partenaires/financeurs-publics/cites-educatives.png"
 	},
